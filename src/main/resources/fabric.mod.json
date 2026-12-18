@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mobcatcher",
+	"version": "${version}",
+	"name": "Mob Catcher",
+	"description": "Capture only the mobs you allow, carry them in an item, and release them somewhere else.",
+	"authors": [
+		"YOUR_NAME"
+	],
+	"contact": {
+		"sources": "https://github.com/YOUR_NAME/mobcatcher"
+	},
+	"license": "MIT",
+	"icon": "assets/mobcatcher/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mobcatcher.MobCatcherMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

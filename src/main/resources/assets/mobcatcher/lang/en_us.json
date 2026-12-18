@@ -1,0 +1,9 @@
+{
+	"item.mobcatcher.mob_catcher": "Mob Catcher",
+	"item.mobcatcher.mob_catcher.filled": "Mob Catcher (%s)",
+	"message.mobcatcher.captured": "Captured %s",
+	"message.mobcatcher.released": "Released %s",
+	"message.mobcatcher.not_allowed": "%s can't be captured",
+	"message.mobcatcher.busy": "%s can't be captured while riding or being ridden",
+	"message.mobcatcher.invalid": "The captured mob can't be released (invalid data)"
+}

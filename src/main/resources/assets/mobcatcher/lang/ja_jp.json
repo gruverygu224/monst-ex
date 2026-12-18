@@ -1,0 +1,9 @@
+{
+	"item.mobcatcher.mob_catcher": "モブキャッチャー",
+	"item.mobcatcher.mob_catcher.filled": "モブキャッチャー（%s）",
+	"message.mobcatcher.captured": "%sを捕獲しました",
+	"message.mobcatcher.released": "%sを放しました",
+	"message.mobcatcher.not_allowed": "%sは捕獲できません",
+	"message.mobcatcher.busy": "%sは乗っている間・乗られている間は捕獲できません",
+	"message.mobcatcher.invalid": "捕獲したモブを放せませんでした（データが不正です）"
+}
